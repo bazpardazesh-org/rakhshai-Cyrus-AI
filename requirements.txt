@@ -1,0 +1,8 @@
+Django
+hazm
+sentence-transformers
+faiss-cpu
+rank-bm25
+httpx
+trafilatura
+llama-cpp-python
